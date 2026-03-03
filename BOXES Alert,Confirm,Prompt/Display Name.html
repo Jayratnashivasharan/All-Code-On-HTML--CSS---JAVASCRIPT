@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Name Input</title>
+<script>
+function displayName() {
+  var name = document.getElementById("name").value;
+  document.getElementById("display").innerHTML = "Hello, " + name + "!";
+}
+</script>
+</head>
+<body>
+<h2>Name Input</h2>
+<form>
+  Enter your name: <input type="text" id="name" name="name"><br><br>
+  <input type="button" value="Display Name" onclick="displayName()">
+</form>
+<p id="display"></p>
+</body>
+</html>

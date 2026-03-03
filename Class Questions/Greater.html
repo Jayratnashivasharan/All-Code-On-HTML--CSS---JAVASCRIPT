@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find Greatest Number</title>
+<script>
+function findGreatest() {
+    var numbers = Array.from(arguments); 
+    var greatest = numbers[0]; 
+    for (var i = 1; i < numbers.length; i++) {
+        if (numbers[i] > greatest) {
+            greatest = numbers[i];
+        }
+    }
+
+    return greatest;
+}
+
+function printGreatest() {
+    var num1 = parseFloat(document.getElementById('num1').value);
+    var num2 = parseFloat(document.getElementById('num2').value);
+    var num3 = parseFloat(document.getElementById('num3').value);
+
+    if (isNaN(num1) || isNaN(num2)) {
+        document.getElementById('result').innerHTML = "Please enter valid numbers in all fields.";
+        return;
+    }
+
+    var greatest;
+
+    if (isNaN(num3)) {
+        greatest = findGreatest(num1, num2);
+    } else {
+        greatest = findGreatest(num1, num2, num3);
+    }
+
+    document.getElementById('result').innerHTML = "The greatest number is: " + greatest;
+}
+</script>
+</head>
+<body>
+
+<h2>Find the Greatest Number</h2>
+
+<label for="num1">Number 1:</label>
+<input type="text" id="num1"><br><br>
+
+<label for="num2">Number 2:</label>
+<input type="text" id="num2"><br><br>
+
+<label for="num3">Number 3:</label>
+<input type="text" id="num3"><br><br>
+
+<button onclick="printGreatest()">Find Greatest</button>
+
+<p id="result"></p>
+
+</body>
+</html>

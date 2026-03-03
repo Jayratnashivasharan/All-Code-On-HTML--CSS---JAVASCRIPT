@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Factorial</title>
+    </head>
+<body>
+    <fieldset>
+        <legend>Factorial of Given Number:</legend>
+         <form method="post" id="form" name="form">
+            Enter Number:<input type="number" name="no"><br><br>
+            <input type="submit" name="submit" value="submit" onclick="fact();"><br>
+            Factorial:<input type="number" name="res"><br><br>
+            <p id="demo"></p>
+        </form>
+<!--         <label>Enter a number:</label>
+        <input type="number" id="no">
+        <button type="submit" onclick="fact()">submit</button>
+            <p id="demo"></p> -->
+    </fieldset>
+    <script type="text/javascript">
+        function fact(){
+            // let no=document.getElementById('no').value;
+            let no=document.form.no.value;
+
+            console.log(no);
+            let i,fact=1;
+            for ( i = 1; i<=no; i++) {
+                fact*=i;
+                console.log(fact);
+            }
+            // document.getElementById('demo').innerHTML=fact;
+            // document.form.res.value=fact;
+            document.write("Factorial of number is:",fact);
+
+        }
+     
+        
+    </script>
+
+
+</body>
+</html>
